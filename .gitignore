@@ -1,0 +1,22 @@
+# NetBeans & Java build artifacts
+nbproject/private/
+build/
+dist/
+out/
+target/
+*.class
+*.log
+
+# Keep project libraries in lib/ (ignore only compiled dist jars)
+dist/*.jar
+
+# Local machine DB config (never commit local SQL passwords)
+db.local.properties
+
+# Other IDEs & OS clutter
+.idea/
+*.iml
+.vscode/
+.nb-gradle/
+.DS_Store
+Thumbs.db
